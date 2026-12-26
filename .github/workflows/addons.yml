@@ -20,3 +20,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: AL-Sayed1/polykit/.github/actions/addon-list@main
+        with:
+          node-version: 24

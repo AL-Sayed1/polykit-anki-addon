@@ -1,0 +1,16 @@
+{
+  "name": "polykit-anki-addon",
+  "version": "1.0.0",
+  "description": "Anki import and export for PolyKit 4.2+.",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AL-Sayed1/polykit-anki-addon"
+  },
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

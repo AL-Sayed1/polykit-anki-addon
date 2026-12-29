@@ -1,4 +1,18 @@
 {
-  "category": "Miscellaneous",
-  "summary": "Import Anki decks with their pictures and review progress, and export PolyKit decks to Anki."
+  "category": "Study tools",
+  "tags": [
+    "Flashcards",
+    "Import"
+  ],
+  "summary": "Bring your Anki decks along, with their pictures and progress.",
+  "description": [
+    "Pick a deck you exported from Anki, and its cards, pictures and tags arrive in Study Hub. With FSRS on, every card is due on the same day as before.",
+    "Going the other way works too: export any PolyKit deck and open it in Anki on your phone."
+  ],
+  "pictures": [
+    {
+      "file": "store/1.webp",
+      "caption": "One new line in the Import menu"
+    }
+  ]
 }

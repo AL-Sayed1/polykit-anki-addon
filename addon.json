@@ -1,7 +1,7 @@
 {
   "id": "anki",
   "name": "Anki decks",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Brings Anki decks into the Study Hub with their pictures and review progress, and saves PolyKit decks as files Anki opens.",
   "author": "AL-Sayed1",
   "homepage": "https://github.com/AL-Sayed1/polykit-anki-addon",

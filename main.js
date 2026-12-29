@@ -144,4 +144,8 @@ exports.activate = (api) => {
   });
 };
 
+// PolyKit takes back the importer and the exporter, so nothing is left to stop here. Having this tells PolyKit 4.4 that
+// the addon can be updated, switched off or removed while PolyKit is open.
+exports.deactivate = () => {};
+
 exports._summary = summary;

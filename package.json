@@ -1,6 +1,6 @@
 {
   "name": "polykit-anki-addon",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Anki import and export for PolyKit 4.2+.",
   "license": "GPL-3.0-only",
   "repository": {
